@@ -34,7 +34,7 @@ Many companies also use one large, expensive model for everything, even for smal
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Request] --> B{Do your rules<br>need a person?}
     B -- Yes --> P[A person decides]
     B -- No --> C[Small model decides<br>and says how sure it is]
