@@ -1,145 +1,140 @@
-<div align="center">
+<img src="banner.png" alt="AI that knows when to ask you. Decision models and recommendation systems. siradj-lamri.vercel.app" width="100%">
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2500&pause=800&color=6C63FF&center=true&vCenter=true&width=750&height=100&lines=Hi+there!+I'm+Siradj+%F0%9F%91%8B;AI+%26+Software+Engineer;Building+System-1+AI+%26+High-Performance+Systems."
-  alt="Siradj animated introduction"
-/>
+# Siradj Mounir Lamri
 
-<p align="center">
-  <a href="https://github.com/sirgio03">
-    <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/siradj-lamri">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Location-Algeria%20%F0%9F%87%A9%F0%9F%87%BF-2e7d32.svg?style=for-the-badge" />
-</p>
+**I build AI that makes a decision, says how sure it is, and asks a person when it isn't.**
 
-</div>
+Decision models, recommendation systems, AI security and governance. Based in Oran, Algeria. I work in English, French and Arabic.
 
-<br>
+[Portfolio](https://siradj-lamri.vercel.app) · [LinkedIn](https://www.linkedin.com/in/siradj-lamri) · [Email](mailto:siradjmounirlamri@gmail.com) · [En français](#en-français)
 
-<p align="center">
-  I'm <b>Siradj Mounir Lamri</b>, an <b>AI &amp; Software Engineer</b> pursuing advanced studies in <b>Artificial Intelligence &amp; Applications</b> in Algeria &#x1F1E9;&#x1F1FF;.<br>
-  I specialize in <b>small, fast inference models (System-1 AI)</b>, high-performance ML backends, and full-stack AI engineering.
-</p>
+## Contents
 
-<br>
+1. [The problem I work on](#the-problem-i-work-on)
+2. [How it works](#how-it-works)
+3. [What I can do for your team](#what-i-can-do-for-your-team)
+4. [Open source](#open-source)
+5. [Client work](#client-work)
+6. [Projects](#projects)
+7. [Free courses](#free-courses)
+8. [Writing](#writing)
+9. [Community](#community)
+10. [Tools I use](#tools-i-use)
+11. [En français](#en-français)
+12. [Work with me](#work-with-me)
 
----
+## The problem I work on
 
-## 🏅 GitHub Achievements
+Most AI gives you an answer. It doesn't tell you when to doubt it.
 
-<div align="center">
+That is fine for a draft email. It is a problem when the AI approves a request, sends a customer to the wrong team, or recommends the wrong product, and nobody notices.
 
-[![YOLO](https://img.shields.io/badge/Achievement-YOLO-%23f7c948?style=for-the-badge&logo=github&logoColor=black)](https://github.com/sirgio03?tab=achievements)
-[![Pull Shark](https://img.shields.io/badge/Achievement-Pull%20Shark%20%F0%9F%A6%88-%230d9eff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirgio03?tab=achievements)
+Many companies also use one large, expensive model for everything, even for small decisions that repeat all day. A small model can handle those faster and for less, and your data can stay on your own servers.
 
-*4 merged pull requests across open-source AI repositories*
+## How it works
 
-</div>
+```mermaid
+flowchart LR
+    A[Request] --> B{Do your rules<br>need a person?}
+    B -- Yes --> P[A person decides]
+    B -- No --> C[Small model decides<br>and says how sure it is]
+    C --> D{Sure enough?}
+    D -- Yes --> E[Done automatically]
+    D -- No --> P
+    P --> F[The answer helps<br>improve the model]
+```
 
----
+1. **Your rules come first.** Some requests always go to a person.
+2. **The model decides, with a score.** The score is tested on cases the model has never seen.
+3. **You choose the limit.** Raise it for more safety. Lower it for more automation.
 
-## 🌟 Featured Open Source Contributions
+You can [move the limit yourself](https://siradj-lamri.vercel.app) on my portfolio.
 
-> Active contributor to high-impact, fast-growing AI & ML repositories.
+## What I can do for your team
 
-<div align="center">
-  <a href="https://github.com/NandhaKishorM/laya">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NandhaKishorM/laya/main/assets/logo-lockup-dark.png" />
-      <img src="https://raw.githubusercontent.com/NandhaKishorM/laya/main/assets/logo-lockup.png" width="240" alt="Laya AI Logo" />
-    </picture>
-  </a>
-</div>
+| You need | What I build |
+| --- | --- |
+| The same decision made again and again | A decision model that approves, routes or prioritizes, and sends unclear cases to a person |
+| Better suggestions for customers or learners | A recommendation system that gives the reason for each choice |
+| Lower AI costs | Small models for routine work. The large model runs only when it is needed |
+| Control over your data and your AI | Limits on what a model can see and decide, and a written record of its tests |
+| A team that can use AI and question it | Hands-on training in English, French or Arabic |
 
-<div align="center">
-  <a href="https://github.com/sirgio03/laya-ignite">
-    <img src="https://raw.githubusercontent.com/sirgio03/laya-ignite/main/assets/laya_ignite_banner.png" width="480" alt="Laya-Ignite Logo">
-  </a>
-</div>
+## Open source
 
-### 🔥 [Laya-Ignite](https://github.com/sirgio03/laya-ignite) — *Zero-Shot to System-1 Decision Bootstrap Engine* &nbsp; [![Discussion](https://img.shields.io/badge/Laya_Discussion-%23495-blueviolet?logo=github)](https://github.com/NandhaKishorM/laya/discussions/495) [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Live%20Demo-orange)](https://huggingface.co/spaces/Lamri26/laya-ignite)
+### Laya
 
-*An automated synthesis & rapid adaptation engine that turns cold-start task criteria into specialized, calibrated sub-35ms Laya decision models in 30 seconds.*
+[Laya](https://github.com/NandhaKishorM/laya) is an open-source engine for AI decisions. It answers set questions, such as "which team should handle this message?", without writing text.
 
-* 🚀 **Automated Synthetic Data:** Generates diverse multi-task datasets and **adversarial hard-negatives** to immunize small models against keyword & negation traps.
-* ⚡ **Rapid Head Adaptation:** Freezes encoder backbones and trains decision heads in ~15–25 seconds with post-hoc temperature calibration (driving ECE < 0.08).
-* 🎨 **Interactive UI:** Built-in Gradio interface for 1-click bootstrapping and real-time sub-35ms live inference playgrounds.
-* ☁️ **Live on HuggingFace Spaces** with ZeroGPU (A10G) — try it at [`Lamri26/laya-ignite`](https://huggingface.co/spaces/Lamri26/laya-ignite).
+| Contribution | What it does | Status |
+| --- | --- | --- |
+| [Batch decisions, #387](https://github.com/NandhaKishorM/laya/pull/387) | Takes up to 256 messages in one request and returns a decision for each. Refuses requests that are too large with a clear error | Merged |
+| [GPU warning, #9](https://github.com/NandhaKishorM/laya/pull/9) | Tells you what to do when the engine silently moves from the graphics card to the slower processor | Merged |
 
----
+### Laya-Ignite
 
-### ⚡ [Laya](https://github.com/NandhaKishorM/laya) — *Sub-35ms System-1 Decision Engine*
+[Laya-Ignite](https://github.com/sirgio03/laya-ignite) helps you start when you have no training data. You describe a decision in plain words, and it writes the training examples, including tricky ones like "do **not** cancel my account".
 
-*Laya is a non-autoregressive AI engine that outputs strict JSON probabilities with sub-35ms latency, eliminating LLM token latency for deterministic workflows.*
+It is an early prototype. [Try the demo](https://huggingface.co/spaces/Lamri26/laya-ignite) or [read the discussion](https://github.com/NandhaKishorM/laya/discussions/495).
 
-| PR | Title | Impact | Status |
-|:--:|-------|--------|:------:|
-| [#387](https://github.com/NandhaKishorM/laya/pull/387) | **Batch Decision Endpoint** `POST /v1/systemone/batch` | Single-forward-pass batching · 503 overload protection · ships in **v0.3.22** | ✅ Merged |
-| [#9](https://github.com/NandhaKishorM/laya/pull/9) | **GPU Fallback Diagnostics** | Fixes silent CPU degradation on NVIDIA Blackwell / RTX 50-series GPUs | ✅ Merged |
+## Client work
 
-**Key technical details — PR #387 (Batch Inference Endpoint):**
-* Designed the `BatchDecideRequest` / `BatchDecisionResponse` Pydantic schema for N-state fan-out over a shared question bank.
-* Implemented `POST /v1/systemone/batch` in FastAPI with single-forward-pass batching to maximize GPU utilization.
-* Added concurrency admission gating (`503 Service Unavailable`) to protect the server under load.
-* Enforced strict option limits (max 20 options per question) with descriptive validation errors.
-* Full test suite: 62 passing tests including new batch endpoint cases, rebased cleanly on `v0.3.21` (`9d95567`).
+**Philigram, a mobile game studio in France.** Since November 2026.
 
-**Other contributions:**
-* 🇩🇿 **Sole Algerian Contributor** to the core Laya ecosystem.
-* 📦 **TypeScript/JavaScript SDK ([`laya-sdk`](https://github.com/sirgio03/laya-js)):** Drop-in replacement for `@typesafe-ai/sdk` with full type safety and decision builders (`choice`, `score`, `noul`).
-* 🎨 **Brand Identity:** Conceptualized the "converging dots" motif adopted as the geometric basis for Laya's official branding.
+I build automation and internal tools for the team. The details stay private to the studio.
 
----
+## Projects
 
-## ⚙️ Tech Stack & Tooling
+| Project | What it is | Status |
+| --- | --- | --- |
+| **Bousla** | A learning platform that adapts to each student. Built with Abdelaziz Mansouri | 1st place, SYNC Hackathon, October 2026 |
+| **[Wasl](https://github.com/metworkdz/wasl)** | Group purchases, shared rides and surplus meals for students. Built in 24 hours with Nedder Mohammed El Amine and Aymen Bennaoum, for Metwork | 3rd place, Bootcamp 1.0 Campus Reboot, December 2026 |
+| **[CourseWorth](https://github.com/sirgio03/COURSE-OR-KHORTI)** | Helps you decide if an online course is worth your time | Open code |
+| **Tifli** | Software for nurseries: check-ins, daily notes, payments and messages to parents | Commercial |
 
-<table>
-<tr>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br><b>Python</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br><b>TypeScript</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"/><br><b>JavaScript</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch"/><br><b>PyTorch</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI"/><br><b>FastAPI</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular"/><br><b>Angular</b></td>
-</tr>
-<tr>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker"/><br><b>Docker</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br><b>Linux</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/><br><b>PostgreSQL</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL"/><br><b>MySQL</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br><b>Git</b></td>
-  <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/><br><b>GitHub</b></td>
-</tr>
-</table>
+## Free courses
 
----
+- [When to trust an AI](https://siradj-lamri.vercel.app/courses/decision-models): five short lessons, no code
+- [Visual hierarchy](https://siradj-lamri.vercel.app/courses/visual-hierarchy): ten lessons, each with something to try
+- [All courses](https://siradj-lamri.vercel.app/courses)
 
-## 📊 GitHub Highlights
+## Writing
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sirgio03&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Siradj's GitHub stats" height="165" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirgio03&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
-</div>
+- [What really slows down AI in Algeria](https://siradj-lamri.vercel.app/writing/ai-adoption-algeria)
+- [Show people how sure the AI is](https://siradj-lamri.vercel.app/writing/show-how-sure-the-ai-is)
+- [24 hours, 3 people, 1 goal: building Wasl](https://siradj-lamri.vercel.app/writing/wasl-24-hours)
 
-<br>
+## Community
 
-## 🧠 Focus & Research Areas
+- I am co-president of GDG On Campus USTO-MB, a community of more than 100 members in Oran
+- I am a freelance mentor at Next Learn Center
+- I run sessions with Metwork, and gave a design workshop with AIESEC in Oran
+- I keep a page about [the people who taught me](https://siradj-lamri.vercel.app/people)
 
-* 🤖 **System-1 AI & Small Specialized Models:** Low-latency classification, routing, and calibrated decision heads.
-* ⚡ **High-Throughput ML Serving:** Batching strategies, concurrent admission gates, and GPU kernel optimizations.
-* 🌐 **Full-Stack AI Products:** Bridging deep learning research with production-grade web APIs and client SDKs.
-* 🎯 **Reliable AI Guardrails:** Structured outputs, schema validation, and defensive API limits.
+## Tools I use
 
-<br>
+| Area | Tools |
+| --- | --- |
+| Decision models | PyTorch, scikit-learn, LightGBM, ONNX Runtime |
+| Language models | Laya, Qwen with QLoRA, Hugging Face Transformers, Algerian dialect |
+| Building and running | Python, FastAPI, SQL, TypeScript, Next.js, Docker, Linux |
 
-<div align="center">
-  <img src="https://media.giphy.com/media/MRDICUC5enJy8/giphy.gif" width="440" alt="Developer animation" />
-  <br><br>
-  <i>"Build things. Learn deeply. Make them useful."</i>
-</div>
+## En français
+
+**Je crée des IA qui prennent une décision, indiquent leur niveau de certitude, et demandent à une personne quand elles ne sont pas sûres.**
+
+Ce que je peux faire pour votre entreprise :
+
+- **Modèles de décision** : valider, orienter ou classer vos demandes par priorité
+- **Systèmes de recommandation** : proposer le bon produit, avec la raison de chaque choix
+- **Réduction des coûts** : de petits modèles pour les tâches courantes
+- **Sécurité et gouvernance** : ce que l'IA peut voir, ce qu'elle peut décider, et qui en est responsable
+- **Formation** : des sessions pratiques en français, en arabe ou en anglais
+
+Vos données peuvent rester sur vos serveurs. Je suis à Oran, et je travaille aussi à distance.
+
+## Work with me
+
+Does your team make the same decision again and again? Tell me which one, how often, and what happens when it goes wrong.
+
+[siradjmounirlamri@gmail.com](mailto:siradjmounirlamri@gmail.com) · [siradj-lamri.vercel.app](https://siradj-lamri.vercel.app)
